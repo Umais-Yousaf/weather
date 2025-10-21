@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import WeatherBackground from './assets/components/WeatherBackground';
+import WeatherBackground from './assets/components/WeatherBackground.jsx';
 import {
   convertTemperature,
   getHumidityValue,
